@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="text-center mb-4">📋 All Students</h2>
+
+<!-- Search Form -->
+<div class="card p-4 shadow mb-4">
+    <form method="POST">
+        <div class="row">
+            <div class="col-md-9">
+                <input type="text" name="search" class="form-control"
+                       placeholder="🔍 Search by student name..."
+                       value="{{ search }}">
+            </div>
+            <div class="col-md-3">
+                <button class="btn btn-primary w-100">Search</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+<!-- Student Table -->
+<div class="card p-4 shadow">
+    {{ table|safe }}
+</div>
+
+{% endblock %}

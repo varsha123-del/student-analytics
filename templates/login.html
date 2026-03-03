@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card p-4 shadow text-center">
+
+    <h2>🎓 Student Login</h2>
+
+    <form method="POST">
+        <input type="text" name="name" class="form-control mt-3" placeholder="Enter Your Name" required>
+        <button type="submit" class="btn btn-primary mt-3">Login</button>
+    </form>
+
+    {% if error %}
+        <p class="text-danger mt-3">{{ error }}</p>
+    {% endif %}
+
+</div>
+{% endblock %}
