@@ -1,28 +1,86 @@
-{% extends "base.html" %}
+<!DOCTYPE html>
+<html>
+<head>
 
-{% block content %}
+<title>Students List</title>
 
-<h2 class="text-center mb-4">📋 All Students</h2>
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
 
-<!-- Search Form -->
-<div class="card p-4 shadow mb-4">
-    <form method="POST">
-        <div class="row">
-            <div class="col-md-9">
-                <input type="text" name="search" class="form-control"
-                       placeholder="🔍 Search by student name..."
-                       value="{{ search }}">
-            </div>
-            <div class="col-md-3">
-                <button class="btn btn-primary w-100">Search</button>
-            </div>
-        </div>
-    </form>
+<style>
+
+body{
+background: linear-gradient(135deg,#667eea,#764ba2);
+color:white;
+font-family:Arial;
+}
+
+table{
+background:white;
+color:black;
+}
+
+h2{
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">All Students List</h2>
+
+<table class="table table-bordered table-striped">
+
+<thead class="thead-dark">
+
+<tr>
+
+<th>Name</th>
+<th>Math</th>
+<th>Programming</th>
+<th>Communication</th>
+<th>Total</th>
+<th>Performance</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{% for s in students %}
+
+<tr>
+
+<td>{{ s.Name }}</td>
+<td>{{ s.Math }}</td>
+<td>{{ s.Programming }}</td>
+<td>{{ s.Communication }}</td>
+<td>{{ s.Total }}</td>
+<td>{{ s.Performance }}</td>
+
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+<div class="text-center mt-3">
+
+<a href="/admin" class="btn btn-light">
+Back to Dashboard
+</a>
+
 </div>
 
-<!-- Student Table -->
-<div class="card p-4 shadow">
-    {{ table|safe }}
 </div>
 
-{% endblock %}
+</body>
+</html>

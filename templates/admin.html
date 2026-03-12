@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+<style>
+
+body{
+background: linear-gradient(120deg,#89f7fe,#66a6ff);
+font-family:Arial;
+}
+
+.card{
+border:none;
+border-radius:15px;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+color:#333;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<h2 class="text-center mb-5">Admin Dashboard</h2>
+
+<div class="row text-center">
+
+<div class="col-md-3 mb-4">
+<div class="card p-4 bg-info text-white">
+<h5>View Students</h5>
+<a href="/students" class="btn btn-light mt-3">Open</a>
+</div>
+</div>
+
+<div class="col-md-3 mb-4">
+<div class="card p-4 bg-success text-white">
+<h5>Top Students</h5>
+<a href="/topstudents" class="btn btn-light mt-3">Open</a>
+</div>
+</div>
+
+<div class="col-md-3 mb-4">
+<div class="card p-4 bg-warning text-white">
+<h5>Weak Students</h5>
+<a href="/weakstudents" class="btn btn-light mt-3">Open</a>
+</div>
+</div>
+
+<div class="col-md-3 mb-4">
+<div class="card p-4 bg-primary text-white">
+<h5>Run Prediction</h5>
+<a href="/prediction" class="btn btn-light mt-3">Open</a>
+</div>
+</div>
+
+</div>
+
+<div class="text-center mt-4">
+
+<a href="/logout" class="btn btn-danger">
+Logout
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
